@@ -1,2 +1,2 @@
 # Backend-Documentation
-<Enter Backend documentation here>
+Enter Backend documentation here
