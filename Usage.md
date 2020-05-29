@@ -1,2 +1,2 @@
 # Usage
-<Enter Usage documentation here>
+Enter Usage documentation here
