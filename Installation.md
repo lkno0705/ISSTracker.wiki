@@ -1,2 +1,2 @@
 # Installation
-<Enter Installation documentation here>
+Enter Installation documentation here
