@@ -1,2 +1,2 @@
 # Frontend-documentation
-<Enter Frontend documentation here>
+Enter Frontend documentation here
