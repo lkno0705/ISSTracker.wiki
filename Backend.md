@@ -11,3 +11,15 @@ XML-Structure for Request responses:
    </data>
 </Request>
 ```
+
+Python Object for ISS-position:
+```Json
+{
+   "requestname": "ISSpos",
+   "data":{
+       "timestamp":"2012-12-15 01:21:05",
+       "latitude": "-17.9617",
+       "longitude": "162.6117"
+    }
+}
+```
