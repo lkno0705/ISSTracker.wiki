@@ -17,7 +17,7 @@ Python Object for ISS-position:
 {
    "requestname": "ISSpos",
    "data":{
-       "timestamp":"2012-12-15 01:21:05",
+       "timestamp":"2012-12-15 01-21-05",
        "latitude": "-17.9617",
        "longitude": "162.6117"
     }
