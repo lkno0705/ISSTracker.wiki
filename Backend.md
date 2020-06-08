@@ -25,10 +25,10 @@ Python Object for ISS-position to database:
 ```
 
 Return Object for get ISSpos[startTime, endTime] from Database
-```
+```Python
 [
-ISSDBKey,
-ISSDBKey,
+ISSDBKey(timeValue='2020-06-05 14-25-04', key='longitude', value=b'1234'),
+ISSDBKey(timeValue='2020-06-05 14-25-04', key='latitude', value=b'1234'),
 ...
 ]
 ```
