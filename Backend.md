@@ -12,7 +12,7 @@ XML-Structure for Request responses:
 </Request>
 ```
 
-Python Object for ISS-position:
+Python Object for ISS-position to database:
 ```Json
 {
    "requestname": "ISSpos",
@@ -22,4 +22,21 @@ Python Object for ISS-position:
        "longitude": "162.6117"
     }
 }
+```
+
+Return Object for get ISSpos[startTime, endTime] from Database
+```
+[
+ISSDBKey,
+ISSDBKey,
+...
+]
+```
+
+ISSDBKey Object
+```Python
+class ISSDBKey:
+    timeValue: str
+    key: str
+    Value: str
 ```
