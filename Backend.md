@@ -24,7 +24,7 @@ Python Object for ISS-position to database:
 }
 ```
 
-Return Object for get ISSpos[startTime, endTime] from Database
+Return Object for get ISSpos (Intervall: [startTime, endTime]) from Database
 ```Python
 [
 ISSDBKey(timeValue='2020-06-05 14-25-04', key='longitude', value=b'1234'),
