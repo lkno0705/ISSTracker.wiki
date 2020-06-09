@@ -46,3 +46,14 @@ Data for coordinates in DB:
 "GeoJson":<Countryname>:<index>:latitude
 "GeoJson":<Countryname>:<index>:longitude
 ```
+
+Request body for ISSDB call:
+```Json
+{
+    "requestname": "ISSDB",
+    "params": {
+             "startTime": "2020-06-09 23-15-00",
+             "endTime": "2020-06-09 23-59-00"
+         }
+}
+```
