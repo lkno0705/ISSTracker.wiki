@@ -12,7 +12,7 @@ XML-Structure for Request responses:
 </Request>
 ```
 
-Python Object for ISS-position to database:
+Python Object for ISS-position from BE to FE:
 ```Json
 {
    "requestname": "ISSpos",
