@@ -1,5 +1,16 @@
 # Backend-Documentation
 
+Requirements:
+- redis
+- linux (tested on Debian)
+
+Python requirements:
+- Python 3.7+
+- requests
+- redis
+- feedparser
+
+
 XML-Structure for Request responses:
 ```XML
 <?xml version="1.0" encoding="UTF-8"?>
