@@ -40,3 +40,9 @@ class ISSDBKey:
     key: str
     Value: str
 ```
+
+Data for coordinates in DB:
+```Json
+"GeoJson":<Countryname>:<index>:latitude
+"GeoJson":<Countryname>:<index>:longitude
+```
