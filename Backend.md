@@ -69,6 +69,16 @@ Request body for ISSDB call:
 }
 ```
 
+Request bory for GeoJson-call:
+country = all returns GeoJson for every country, other wise the GeoJson for the specified country will be returned
+```Json
+{
+    "requestname": "ISSDB",
+    "params": {
+             "country":"all"
+         }
+}
+```
 return Value for GeoJson-call for single Country:
 ```Json
 {"countryname": "Brazil",
