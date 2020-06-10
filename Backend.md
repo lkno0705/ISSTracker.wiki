@@ -71,5 +71,8 @@ Request body for ISSDB call:
 
 return Value for GeoJson-call for single Country:
 ```Json
-{'countryname': 'Brazil', '0': {'latitude': b'-57.62513342958296', 'longitude': b'-30.216294854454258'}, '1': {'latitude': b'-56.29089962423908', 'longitude': b'-28.85276051200089'}, '2': {'latitude': b'-55.16228634298457', 'longitude': b'-27.881915378533463'}}
+{'countryname': 'Brazil',
+'0': {'latitude': b'-57.62513342958296', 'longitude': b'-30.216294854454258'},
+'1': {'latitude': b'-56.29089962423908', 'longitude': b'-28.85276051200089'},
+'2': {'latitude': b'-55.16228634298457', 'longitude': b'-27.881915378533463'}}
 ```
