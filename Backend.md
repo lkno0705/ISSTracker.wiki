@@ -71,22 +71,22 @@ Request body for ISSDB call:
 
 return Value for GeoJson-call for single Country:
 ```Json
-{'countryname': 'Brazil',
-'0': {'latitude': b'-57.62513342958296', 'longitude': b'-30.216294854454258'},
-'1': {'latitude': b'-56.29089962423908', 'longitude': b'-28.85276051200089'},
-'2': {'latitude': b'-55.16228634298457', 'longitude': b'-27.881915378533463'}}
+{"countryname": "Brazil",
+"0": {"latitude": "-57.62513342958296", "longitude": "-30.216294854454258"},
+"1": {"latitude": "-56.29089962423908", "longitude": "-28.85276051200089"},
+"2": {"latitude": "-55.16228634298457", "longitude": "-27.881915378533463"}}
 ```
 
 return Value for GeoJson-call all countrys:
 ```Json
-[{'countryname': 'Uruguay',
-    '0': {'latitude': b'-57.62513342958296', 'longitude': b'-30.216294854454258'},
-    '1': {'latitude': b'-56.97602576356473', 'longitude': b'-30.109686374636127'},
-    '2': {'latitude': b'-55.97324459494093', 'longitude': b'-30.883075860316303'},
-    '3': {'latitude': b'-55.601510179249345', 'longitude': b'-30.853878676071393'},
-{'countryname': 'Suriname',
-    '0': {'latitude': b'-57.14743648947688', 'longitude': b'5.973149929219161'},
-    '1': {'latitude': b'-55.9493184067898', 'longitude': b'5.772877915872002'},
-    '2': {'latitude': b'-55.841779751190415', 'longitude': b'5.953125311706059'},
-    '3': {'latitude': b'-55.033250291551774', 'longitude': b'6.025291449401664'}]
+[{"countryname": "Uruguay",
+    "0": {"latitude": "-57.62513342958296", "longitude": "-30.216294854454258"},
+    "1": {"latitude": "-56.97602576356473", "longitude": "-30.109686374636127"},
+    "2": {"latitude": "-55.97324459494093", "longitude": "-30.883075860316303"},
+    "3": {"latitude": "-55.601510179249345", "longitude": "-30.853878676071393"},
+{"countryname": "Suriname",
+    "0": {"latitude": "-57.14743648947688", "longitude": "5.973149929219161"},
+    "1": {"latitude": "-55.9493184067898", "longitude": "5.772877915872002"},
+    "2": {"latitude": "-55.841779751190415", "longitude": "5.953125311706059"},
+    "3": {"latitude": "-55.033250291551774", "longitude": "6.025291449401664"}]
 ```
