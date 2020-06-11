@@ -9,6 +9,7 @@ Python requirements:
 - requests
 - redis
 - feedparser
+- ssl
 
 
 XML-Structure for Request responses:
@@ -69,7 +70,7 @@ Request body for ISSDB call:
 }
 ```
 
-Request bory for GeoJson-call:
+Request body for GeoJson-call:
 country = all returns GeoJson for every country, other wise the GeoJson for the specified country will be returned
 ```Json
 {
