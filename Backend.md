@@ -100,4 +100,7 @@ return Value for GeoJson-call all countrys:
     "1": {"latitude": "-55.9493184067898", "longitude": "5.772877915872002"},
     "2": {"latitude": "-55.841779751190415", "longitude": "5.953125311706059"},
     "3": {"latitude": "-55.033250291551774", "longitude": "6.025291449401664"}}]
+
+return Value of AstrosOnISS (names are just examples):
 ```
+['Chris Cassidy', 'Anatoly Ivanishin', 'Ivan Vagner', 'Doug Hurley', 'Bob Behnken']
