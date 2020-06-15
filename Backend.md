@@ -129,3 +129,7 @@ Return value example of issCurrPos:
 ```Python
 {'latitude': -16.1781, 'longitude': -165.9373, 'timestamp': '2020-06-14 18-40-07'}
 ```
+Return value example of geocoder(address):
+```Python
+{'longitude': 8.567480100000001, 'latitude': 49.11733995}
+```
