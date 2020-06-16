@@ -133,6 +133,7 @@ Return value example of geocoder(address):
 ```Python
 {'longitude': 8.567480100000001, 'latitude': 49.11733995}
 ```
+Return value Country passes
 ```Python
 {'numberOfPasses': 1,
 'passes': [{'startTime': '2020-06-15 12-14-14', 'endTime': '2020-06-15 12-15-45'}]}
