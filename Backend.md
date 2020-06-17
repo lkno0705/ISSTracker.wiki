@@ -142,3 +142,12 @@ Return value Country passes
 {'numberOfPasses': 1,
 'passes': [{'startTime': '2020-06-15 12-14-14', 'endTime': '2020-06-15 12-15-45'}]}
 ```
+Return value of getRSS-Feed Call:
+```Python
+[
+{'title': 'Space to Ground: Home at Last: 03/02/2018', 'summary': 'One crew is home safe, one crew is orbiting Earth and another crew is preparing for launch, this week on #SpaceToGround.', 'published': '2018-03-02 03-02-00', 'link': 'http://www.nasa.gov/mediacast/space-to-ground-home-at-last-03022018'}
+, {'title': 'Space to Ground: Tracking a Monster: 9/8/2017', 'summary': 'Three station crew members returned to Earth last week as Texas recovers from Hurricane Harvey. Another monstrous hurricane, Irma, was pictured from the space station.', 'published': '2017-09-08 12-00-00', 'link': 'http://www.nasa.gov/mediacast/space-to-ground-tracking-a-monster-982017'}
+, {'title': 'Space to Ground: Record Breaking: 07/3/15', 'summary': "On this week's #SpaceToGround, SpaceX loses a space freighter, Russia launches a Progress resupply ship and Commander Gennady breaks the record for cumulative time in space.", 'published': '2015-07-03 08-12-00', 'link': 'http://www.nasa.gov/mediacast/space-to-ground-record-breaking-07315'}
+, {'title': 'Space to Ground - 02/21/14', 'summary': "Space to Ground is your weekly update on what's happening on the station. Question or comment? Use #spacetoground to talk to us.", 'published': '2014-02-21 21-16-00', 'link': 'http://www.nasa.gov/content/space-to-ground-022114'}
+]
+```
