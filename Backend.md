@@ -168,3 +168,7 @@ Return value of getRSS-Feed Call:
 {'title': 'Space to Ground - 02/21/14', 'summary': "Space to Ground is your weekly update on what's happening on the station. Question or comment? Use #spacetoground to talk to us.", 'published': '2014-02-21 21-16-00', 'link': 'http://www.nasa.gov/content/space-to-ground-022114'}
 ]
 ```
+Return value of issFuturePasses(longitude, latitude, number=10):
+```Python
+['2020-06-18 21-31-17', '2020-06-18 23-04-25', '2020-06-19 00-40-54', '2020-06-19 02-18-24', '2020-06-19 03-55-37', '2020-06-19 05-32-27', '2020-06-19 07-10-10', '2020-06-19 22-16-59', '2020-06-19 23-52-57', '2020-06-20 01-30-21']
+```
