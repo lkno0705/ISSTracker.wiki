@@ -53,6 +53,23 @@ class ISSDBKey:
     Value: str
 ```
 
+XML-Data for ISSDBKey Object
+```XML
+<Request>
+   <requestName>ISSDB</requestName>
+   <data>
+     <timeValue time="2020-06-05 14-25-04">
+       <longitude>1.6688</longitude>
+       <latitude>4.3681</latitude>
+     </timeValue>
+     <timeValue time="2020-06-05 14-15-04">
+       <latitude>6.7505</latitude>
+       <longitude>2.5784</longitude>
+     </timeValue>
+   </data>
+</Request>
+```
+
 Data for coordinates in DB:
 ```Json
 "GeoJson":<Countryname>:<index>:latitude
