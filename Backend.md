@@ -69,6 +69,39 @@ XML-Data for ISSDBKey Object
    </data>
 </Request>
 ```
+XML-Data for AstrosOnISS Object
+```XML
+<Request>
+    <requestName>AstrosOnISS</requestName>
+    <data>
+        <Astro name="Chris Cassidy">
+            <picture>https://de.wikipedia.org/wiki/Datei:Robertbehnkenv2.jpg</picture>
+            <flag>https://upload.wikimedia.org/wikipedia/en/thumb/a/a4/Flag_of_the_United_States.svg/220px-Flag_of_the_United_States.svg.png</flag>
+            <nation>USA</nation>
+        </Astro>
+        <Astro name="Anatoly Ivanishin">
+            <picture>https://de.wikipedia.org/wiki/Datei:Robertbehnkenv2.jpg</picture>
+            <flag>https://upload.wikimedia.org/wikipedia/en/thumb/a/a4/Flag_of_the_United_States.svg/220px-Flag_of_the_United_States.svg.png</flag>
+            <nation>USA</nation>
+        </Astro>
+        <Astro name="Ivan Vagner">
+            <picture>https://de.wikipedia.org/wiki/Datei:Robertbehnkenv2.jpg</picture>
+            <flag>https://upload.wikimedia.org/wikipedia/en/thumb/a/a4/Flag_of_the_United_States.svg/220px-Flag_of_the_United_States.svg.png</flag>
+            <nation>USA</nation>
+        </Astro>
+        <Astro name="Doug Hurley">
+            <picture>https://de.wikipedia.org/wiki/Datei:Robertbehnkenv2.jpg</picture>
+            <flag>https://upload.wikimedia.org/wikipedia/en/thumb/a/a4/Flag_of_the_United_States.svg/220px-Flag_of_the_United_States.svg.png</flag>
+            <nation>USA</nation>
+        </Astro>
+        <Astro name="Bob Behnken">
+            <picture>https://de.wikipedia.org/wiki/Datei:Robertbehnkenv2.jpg</picture>
+            <flag>https://upload.wikimedia.org/wikipedia/en/thumb/a/a4/Flag_of_the_United_States.svg/220px-Flag_of_the_United_States.svg.png</flag>
+            <nation>USA</nation>
+        </Astro>
+    </data>
+</Request>
+```
 
 Data for coordinates in DB:
 ```Json
