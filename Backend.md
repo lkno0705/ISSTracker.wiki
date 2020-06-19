@@ -217,3 +217,15 @@ Parameters for RSS-Feed call:
     }
 }
 ```
+ISSpastPasses parameter:
+```Json
+"params": {
+         "latitude": -2.1496,
+         "longitude": -96.0077,
+         "radius": 50
+     }
+```
+ISSpastPasses return value
+```Python
+{'numberOfPasses': 1, 'passes': [{'startTime': '2020-06-19 22-55-21', 'endTime': '2020-06-19 22-55-26'}]}
+```
