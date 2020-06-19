@@ -10,6 +10,7 @@ Python requirements:
 - redis
 - feedparser
 - ssl
+- pytz
 
 
 XML-Structure for Request responses:
