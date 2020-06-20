@@ -1,2 +1,4 @@
 # Installation
-Enter Installation documentation here
+
+First you need to install git:
+` sudo apt-get install git`
