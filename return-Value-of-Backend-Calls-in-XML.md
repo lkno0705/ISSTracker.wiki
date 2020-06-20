@@ -131,3 +131,14 @@ XML-Data for RSSFeeds Object
   </data>
 </Request>
 ```
+
+XML-Data for ISSPosition Object
+```XML
+<Request>
+   <requestName>ISSpos</requestName>
+   <data>
+       <longitude>1.6688</longitude>
+       <latitude>4.3681</latitude>
+   </data>
+</Request>
+```
