@@ -101,7 +101,7 @@ XML-Data for ISSFlyBys Object
              <endTime>
             </endTime>
          </pass>
-<pass>
+          <pass>
             <startTime>
              </startTime>
             <endTime>
