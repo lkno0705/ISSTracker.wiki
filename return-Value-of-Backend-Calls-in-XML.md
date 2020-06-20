@@ -49,3 +49,65 @@ XML-Data for AstrosOnISS Object
 
 
 ```
+XML-Data for GeoJSON Object
+```XML
+<Request>
+	<requestName> GeoJson </requestName>
+	<data>
+		<countries>
+			<country name="Uruguay">
+				<1>
+					<latitute>-57.62513342958296</latitude>
+					<longitude>-30.216294854454258</longitude>
+				</1>
+			</country>
+		</countries>
+	</data>
+</Request>
+```
+
+XML-Data for ISSFuturePasses Object
+```XML
+<Request>
+	<requestName> ISS Future Passes </requestName>
+	<data>
+        <timeValue>
+            <time index=1>
+                <futurePassDatetime> 2020-06-05 14-15-04 </futurePassDatetime>
+                <duration> 635 </duration>
+            </time>
+            <time index=2>
+                <futurePassDatetime> 2020-06-05 18-15-04 </futurePassDatetime>
+                <duration> 500 </duration>
+            </time>
+        </timeValue>
+	</data>
+</Request>
+```
+
+XML-Data for ISSFlyBys Object
+```XML
+
+<Request>
+<requestName>ISSpastPasses/ISSCountryPasses</requestName>
+<data>
+	<numberOfPasses>
+		3
+	</numberOfPasses>
+	<passes>
+		<pass>
+            <startTime>
+             </startTime>
+             <endTime>
+            </endTime>
+         </pass>
+<pass>
+            <startTime>
+             </startTime>
+            <endTime>
+            </endTime>
+         </pass>
+	</passes>
+</data>
+ </Request>
+```
