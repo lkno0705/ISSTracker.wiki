@@ -95,16 +95,12 @@ XML-Data for ISSFlyBys Object
 	     </numberOfPasses>
 	     <passes>
 		<pass>
-                  <startTime>
-                  </startTime>
-                  <endTime>
-                  </endTime>
+                  <startTime>...</startTime>
+                  <endTime>... </endTime>
                 </pass>
 		<pass>
-                  <startTime>
-                  </startTime>
-                  <endTime>
-                  </endTime>
+                 <startTime>...</startTime>
+                 <endTime>... </endTime>
                 </pass>
 	     </passes>
 	  </data>
@@ -117,16 +113,16 @@ XML-Data for RSSFeeds Object
   <requestName>RssFeed</requestName>
   <data>
       <RSSFeed>
-         <title></title>
-         <summary></summary>
-         <published></published>
-         <link></link>
+         <title>...</title>
+         <summary>...</summary>
+         <published>...</published>
+         <link>...</link>
       </RSSFeed>
       <RSSFeed>
-         <title></title>
-         <summary></summary>
-         <published></published>
-         <link></link>
+         <title>...</title>
+         <summary>...</summary>
+         <published>...</published>
+         <link>...</link>
       </RSSFeed>
   </data>
 </Request>
