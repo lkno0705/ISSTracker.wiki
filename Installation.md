@@ -11,7 +11,7 @@ Now you need to clone our repository to your desired location. To do this naviga
 ```Sh
 cd <path>
 ```
-<path> has to be replaced with the path to your desired location. Now clone our repository with:
+`<path>` has to be replaced with the path to your desired location. Now clone our repository with:
 ```Sh
 git clone https://github.com/lkno0705/ISSTracker.git
 ```
