@@ -110,3 +110,24 @@ XML-Data for ISSFlyBys Object
 	  </data>
 </Request>
 ```
+
+XML-Data for RSSFeeds Object
+```XML
+<Request>
+  <requestName>RssFeed</requestName>
+  <data>
+      <RSSFeed>
+         <title></title>
+         <summary></summary>
+         <published></published>
+         <link></link>
+      </RSSFeed>
+      <RSSFeed>
+         <title></title>
+         <summary></summary>
+         <published></published>
+         <link></link>
+      </RSSFeed>
+  </data>
+</Request>
+```
