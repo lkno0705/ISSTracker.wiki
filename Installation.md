@@ -29,4 +29,4 @@ After the script finished you can start our server by executing our start shells
 ```
 Our website should now be available at [http://127.0.0.1:8080](http://127.0.0.1:8080)
 
-To stop our servers just hit **ctrl + c** in your Terminal
+To stop our servers just hit **ctrl + c** in your terminal
