@@ -87,27 +87,26 @@ XML-Data for ISSFuturePasses Object
 
 XML-Data for ISSFlyBys Object
 ```XML
-
 <Request>
-<requestName>ISSpastPasses/ISSCountryPasses</requestName>
-<data>
-	<numberOfPasses>
-		3
-	</numberOfPasses>
-	<passes>
-		<pass>
+	<requestName>ISSpastPasses/ISSCountryPasses</requestName>
+	<data>
+		<numberOfPasses>
+			3
+		</numberOfPasses>
+		<passes>
+			<pass>
             <startTime>
-             </startTime>
-             <endTime>
-            </endTime>
-         </pass>
-          <pass>
-            <startTime>
-             </startTime>
+            </startTime>
             <endTime>
             </endTime>
-         </pass>
-	</passes>
-</data>
- </Request>
+        </pass>
+			<pass>
+            <startTime>
+            </startTime>
+            <endTime>
+            </endTime>
+        </pass>
+		</passes>
+	</data>
+</Request>
 ```
