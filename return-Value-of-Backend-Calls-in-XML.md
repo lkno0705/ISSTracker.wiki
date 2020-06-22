@@ -69,7 +69,7 @@ XML-Data for GeoJSON Object
 XML-Data for ISSFuturePasses Object
 ```XML
 <Request>
-	<requestName> ISS Future Passes </requestName>
+	<requestName> ISSfuturePasses </requestName>
 	<data>
         <timeValue>
             <time index=1>
