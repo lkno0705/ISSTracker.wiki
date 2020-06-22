@@ -110,20 +110,20 @@ XML-Data for ISSFlyBys Object
 XML-Data for RSSFeeds Object
 ```XML
 <Request>
-  <requestName>RssFeed</requestName>
+  <requestName>RSS-Feed</requestName>
   <data>
-      <RSSFeed>
+      <RSS-Feed>
          <title>...</title>
          <summary>...</summary>
          <published>...</published>
          <link>...</link>
-      </RSSFeed>
-      <RSSFeed>
+      </RSS-Feed>
+      <RSS-Feed>
          <title>...</title>
          <summary>...</summary>
          <published>...</published>
          <link>...</link>
-      </RSSFeed>
+      </RSS-Feed>
   </data>
 </Request>
 ```
