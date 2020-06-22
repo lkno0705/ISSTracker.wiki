@@ -1,5 +1,6 @@
 XML-Data for ISSDBKey Object
 ```XML
+<?xml version="1.0" encoding="UTF-8"?>
 <Request>
    <requestName>ISSDB</requestName>
    <data>
@@ -16,6 +17,7 @@ XML-Data for ISSDBKey Object
 ```
 XML-Data for AstrosOnISS Object
 ```XML
+<?xml version="1.0" encoding="UTF-8"?>
 <Request>
     <requestName>AstrosOnISS</requestName>
     <data>
@@ -51,6 +53,7 @@ XML-Data for AstrosOnISS Object
 ```
 XML-Data for GeoJSON Object
 ```XML
+<?xml version="1.0" encoding="UTF-8"?>
 <Request>
 	<requestName> GeoJson </requestName>
 	<data>
@@ -68,6 +71,7 @@ XML-Data for GeoJSON Object
 
 XML-Data for ISSFuturePasses Object
 ```XML
+<?xml version="1.0" encoding="UTF-8"?>
 <Request>
 	<requestName> ISSfuturePasses </requestName>
 	<data>
@@ -87,6 +91,7 @@ XML-Data for ISSFuturePasses Object
 
 XML-Data for ISSFlyBys Object
 ```XML
+<?xml version="1.0" encoding="UTF-8"?>
 <Request>
 	<requestName>ISSpastPasses/ISSCountryPasses</requestName>
 	   <data>
@@ -109,6 +114,7 @@ XML-Data for ISSFlyBys Object
 
 XML-Data for RSSFeeds Object
 ```XML
+<?xml version="1.0" encoding="UTF-8"?>
 <Request>
   <requestName>RSS-Feed</requestName>
   <data>
@@ -130,6 +136,7 @@ XML-Data for RSSFeeds Object
 
 XML-Data for ISSPosition Object
 ```XML
+<?xml version="1.0" encoding="UTF-8"?>
 <Request>
    <requestName>ISSpos</requestName>
    <data>
