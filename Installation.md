@@ -3,8 +3,13 @@
 The servers were tested on Debian 10 (Buster)
 
 If you work with a clean WSL Debian start installation process with:
+```Sh
 sudo apt-get update
+```
+and
+```Sh
 sudo apt-get upgrade
+```
 
 
 
