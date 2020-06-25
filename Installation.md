@@ -15,7 +15,7 @@ sudo apt-get upgrade
 ```
 to avoid problems during the install process.
 
-Then start the installation:<br>
+**Then start the installation:**<br>
 
 
 First you need to install git:
