@@ -2,6 +2,12 @@
 **LINUX IS REQUIRED!!**
 The servers were tested on Debian 10 (Buster)
 
+If you work with a clean WSL Debian start installation process with:
+sudo apt-get update
+sudo apt-get upgrade
+
+
+
 Open terminal. <br>
 First you need to install git:
 ```Sh
