@@ -14,6 +14,11 @@ and
 sudo apt-get upgrade
 ```
 to avoid problems during the install process.
+If you still get Errors like: "invalid argument update; Invalid argument -y" etc.
+run this command:
+```Sh
+sed -i -e 's/\r$//' install.sh
+```
 
 **Then start the installation:**<br>
 
