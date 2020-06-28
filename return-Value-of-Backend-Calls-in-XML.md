@@ -59,10 +59,10 @@ XML-Data for GeoJSON Object
 	<data>
 		<countries>
 			<country name="Uruguay">
-				<1>
+				<point>
 					<latitute>-57.62513342958296</latitude>
 					<longitude>-30.216294854454258</longitude>
-				</1>
+				</point>
 			</country>
 		</countries>
 	</data>
