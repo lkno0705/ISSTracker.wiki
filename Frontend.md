@@ -3,8 +3,10 @@
 
 # Leaflet Docu
 [For more info around leaflet.js](https://leafletjs.com/)
-# Moving Marker
+# Extensions
 [For more info around MovingMarker.js](https://github.com/ewoken/Leaflet.MovingMarker)
+[For more info around leaflet-kml](https://github.com/windycom/leaflet-kml)
+[For more info around leaflet-gpx](https://github.com/mpetazzoni/leaflet-gpx)
 
 # createMap.js
 Here the map is initialised, tile set is loaded and controls added. 
