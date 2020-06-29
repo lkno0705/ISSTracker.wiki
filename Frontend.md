@@ -21,7 +21,7 @@ In $(document).ready functions are called which need the map object to be ready.
 In this JS the functions for the context menu are mapped.
 
 # crewCompliment.js
-In this script the click event on the ISS is handled. There is a call to the back end to receive the information and the information is displayed in a <div> which is next to the mouse cursor.
+In this script the click event on the ISS is handled. There is a call to the back end to receive the information and the information is displayed in a ```<div>``` which is next to the mouse cursor.
 
 # gpxRender.js
 
