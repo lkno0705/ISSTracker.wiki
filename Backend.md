@@ -72,6 +72,17 @@ Request body for ISSDB call:
 }
 ```
 
+Request body for GeocodingAddress-call:
+```Json
+{
+    "requestname": "GeocodingAddress",
+    "params": {
+             "q": "postcode, country"
+         }
+
+
+}
+
 Request body for GeoJson-call:
 country = all returns GeoJson for every country, other wise the GeoJson for the specified country will be returned
 ```Json
