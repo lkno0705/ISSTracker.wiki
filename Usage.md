@@ -8,7 +8,7 @@ Here is a list of our functionalities:
 * [Marker-Input](https://github.com/lkno0705/ISSTracker/wiki/Usage/#Marker-Input)
 * [Position-Input](https://github.com/lkno0705/ISSTracker/wiki/Usage/#Position-Input)
 * [Radius-Slider](https://github.com/lkno0705/ISSTracker/wiki/Usage/#Radius-Slider)
-* [Future- and Past-Passes over position](https://github.com/lkno0705/ISSTracker/wiki/Usage/#Future-and-Past-Passes-over-Position)
+* [Future- and Past-Passes over position](https://github.com/lkno0705/ISSTracker/wiki/Usage/#Future)
 * [Draw ISS-Route](https://github.com/lkno0705/ISSTracker/wiki/Usage/#Draw-ISS-Route)
 * [Time-Slider](https://github.com/lkno0705/ISSTracker/wiki/Usage/#Time-Slider)
 * [Follow ISS](https://github.com/lkno0705/ISSTracker/wiki/Usage/#Follow-ISS)
