@@ -14,6 +14,7 @@ Here is a list of our functionalities:
 * [Follow ISS](https://github.com/lkno0705/ISSTracker/wiki/Usage/#Follow-ISS)
 * [Light- and Dark-Mode](https://github.com/lkno0705/ISSTracker/wiki/Usage/#Light-and-Dark-Mode)
 * [RSS-Feed](https://github.com/lkno0705/ISSTracker/wiki/Usage/#RSS-Feed)
+* [RSS-Feed Paging](https://github.com/lkno0705/ISSTracker/wiki/Usage/#RSS-Feed-Paging)
 
 ##  Show ISS-Crew
 When you click on the ISS-Button a list of the current astronauts on the ISS are shown in a Pop-up.
@@ -77,3 +78,8 @@ You will be able to choose a color-theme of dark- or light-mode. Examples are se
 The RSS-Feed is a collection of NASA news which are easily found in the top right corner of our website. If you look closely you will find a with or black triangle, depending on the theme-mode your in, in the top right corner.
 
 ![RSS](https://github.com/lkno0705/ISSTracker/blob/master/images/RSS.png)
+
+## RSS-Feed Paging
+When the RSS-Feed is opend, you can access all the new reports and news by paging through the feed with the two buttons on the bottom of the feed.
+
+![RSS](https://github.com/lkno0705/ISSTracker/blob/master/images/Paging.png)
