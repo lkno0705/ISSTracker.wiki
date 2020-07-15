@@ -62,7 +62,7 @@ By using this button a route is drawn on the map. This route is the current flyo
 ![Route](https://github.com/lkno0705/ISSTracker/blob/master/images/Route.png)
 
 ## Time-Slider
-With this slider it´s possible to set the time for the Draw ISS-Route function. This time shows how far the route of the ISS can be drawn in the past.
+With this slider it's possible to set the time for the Draw ISS-Route function. This time shows how far the route of the ISS can be drawn in the past.
 
 ## Follow ISS
 Activating this button will set the ISS in center of the map. While this button is on you can not zoom out of the map an click on any clickable element.
