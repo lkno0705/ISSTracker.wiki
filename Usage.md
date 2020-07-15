@@ -79,7 +79,7 @@ The RSS-Feed is a collection of NASA news which are easily found in the top righ
 
 ![RSS](https://github.com/lkno0705/ISSTracker/blob/master/images/RSS.png)
 
-##RSS-Feed Paging
+## RSS-Feed Paging
 When the RSS-Feed is opend, you can access all the new reports and news by paging through the feed with the two buttons on the bottom of the feed.
 
 ![RSS](https://github.com/lkno0705/ISSTracker/blob/master/images/Paging.png)
