@@ -75,11 +75,6 @@ You will be able to choose a color-theme of dark- or light-mode. Examples are se
 ![Theme](https://github.com/lkno0705/ISSTracker/blob/master/images/Theme.png)
 
 ## RSS-Feed
-The RSS-Feed is a collection of NASA news which are easily found in the top right corner of our website. If you look closely you will find a with or black triangle, depending on the theme-mode your in, in the top right corner.
+The RSS-Feed is a collection of NASA news which are easily found in the top right corner of our website. If you look closely you will find a with or black triangle, depending on the theme-mode your in, in the top right corner. When the RSS-Feed is opend, you can access all the new reports and news by paging through the feed with the two buttons on the bottom of the feed.
 
 ![RSS](https://github.com/lkno0705/ISSTracker/blob/master/images/RSS.png)
-
-## RSS-Feed Paging
-When the RSS-Feed is opend, you can access all the new reports and news by paging through the feed with the two buttons on the bottom of the feed.
-
-![RSS](https://github.com/lkno0705/ISSTracker/blob/master/images/Paging.png)
