@@ -57,7 +57,7 @@ After entering a position in a way of your choosing, you will be able to see inf
 ![Passes](https://github.com/lkno0705/ISSTracker/blob/master/images/Passes.png)
 
 ## Draw ISS-Route
-By using this button a route is drawn on the map. This route is the current flyover of the ISS.
+By using this button a route is drawn on the map. This route is the current flyover of the ISS depending on the time you set on the [Time-Slider](https://github.com/lkno0705/ISSTracker/wiki/Usage/#Time-Slider). By hovering over a specific point on the route you can see when the exact flyby over that particular position was.
 
 ![Route](https://github.com/lkno0705/ISSTracker/blob/master/images/Route.png)
 
